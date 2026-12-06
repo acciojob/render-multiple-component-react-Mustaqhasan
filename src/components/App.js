@@ -3,7 +3,10 @@ import '../styles/App.css';
 
 const App = () => {
   return (
-    <div id="main">hi</div>
+    <div className="ns-wrapper" id="main">
+      <h1 data-ns-test="project-name">My-project</h1>
+      <h2 data-ns-test="project-description">Description of my project</h2>
+    </div>
   )
 }
 
