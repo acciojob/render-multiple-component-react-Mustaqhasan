@@ -16,4 +16,4 @@ const arr=[{
 },
           ]
 
-ReactDOM.render(<App data={arr} />, document.getElementById("root"));
+ReactDOM.render(<App arr={arr} />, document.getElementById("root"));
