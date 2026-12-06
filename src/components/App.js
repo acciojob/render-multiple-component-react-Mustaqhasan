@@ -1,11 +1,11 @@
 import React, {Component, useState} from "react";
 import '../styles/App.css';
 
-const App = () => {
+const App = (props) => {
   return (
     <div className="ns-wrapper" id="main">
-      <h1 data-ns-test="project-name">My-project</h1>
-      <h2 data-ns-test="project-description">Description of my project</h2>
+      <h1 data-ns-test="project-name">{props.name}</h1>
+      <h6 data-ns-test="project-description">{props.desc}</h6>
     </div>
   )
 }
